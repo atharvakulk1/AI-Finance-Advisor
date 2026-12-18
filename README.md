@@ -3,7 +3,7 @@
 A personal finance web app that tracks income and spending, plans budgets and
 savings goals, scores financial health, and answers money questions with AI.
 
-**Status:** Idea / PRD stage (not built yet)
+**Status:** Idea / PRD stage  (not built yet)
 
 ## Planned features
 - Expense tracking and CSV upload
